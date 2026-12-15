@@ -1,1 +1,507 @@
 
+/* =====================================
+   LA TIENDITA DE LOLITA
+   Estilos generales
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: #fff7fa;
+    color: #70465a;
+    text-align: center;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+    background: linear-gradient(135deg, #ffdce9, #fff0f6);
+    padding: 35px 15px 25px;
+    border-bottom: 3px solid #f3b7d0;
+}
+
+.encabezado h1 {
+    margin: 0;
+    color: #c65387;
+    font-size: clamp(28px, 5vw, 42px);
+}
+
+.adorno {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.subtitulo {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.estilo {
+    color: #d66f9c;
+    font-weight: bold;
+}
+
+/* =====================================
+   NAVEGACIÓN
+===================================== */
+
+.navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 12px;
+    background: #fff;
+}
+
+.navegacion a {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #ffe2ee;
+    color: #a83f70;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.navegacion a:hover {
+    background: #d66f9c;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+
+.contenedor {
+    width: min(1100px, calc(100% - 30px));
+    margin: 0 auto;
+}
+
+.bienvenida {
+    padding: 30px 10px;
+}
+
+.bienvenida h2 {
+    color: #c65387;
+    font-size: 26px;
+}
+
+.decoracion {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+/* =====================================
+   CATEGORÍAS
+===================================== */
+
+.categoria {
+    padding: 30px 0;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed #efb6ce;
+    scroll-margin-top: 20px;
+}
+
+.categoria h2 {
+    color: #c65387;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.descripcion-categoria {
+    color: #94677c;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   PRODUCTOS
+===================================== */
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.producto {
+    background: white;
+    border: 2px solid #f5c7da;
+    border-radius: 18px;
+    padding: 20px 15px;
+    box-shadow: 0 4px 12px rgba(190, 100, 140, 0.10);
+    transition: transform 0.2s, box-shadow 0.2s;
+    min-width: 0;
+}
+
+.producto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(190, 100, 140, 0.18);
+}
+
+.imagen-producto {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.producto h3 {
+    color: #b94e7e;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.producto p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.precio {
+    color: #c65387;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* =====================================
+   SELECTOR DE CANTIDAD
+===================================== */
+
+.selector-cantidad {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 18px auto 5px;
+}
+
+.selector-cantidad button {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #e98bb2;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.selector-cantidad button:hover {
+    background: #c65387;
+    transform: scale(1.08);
+}
+
+.selector-cantidad output {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 38px;
+    background: #fff0f6;
+    border: 1px solid #f1bfd3;
+    border-radius: 10px;
+    color: #8d4264;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =====================================
+   BOTÓN HACER PEDIDO
+===================================== */
+
+.boton-pedido {
+    display: block;
+    width: min(280px, 100%);
+    margin: 28px auto 5px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 30px;
+    background: #d66f9c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.boton-pedido:hover {
+    background: #b94e7e;
+    transform: scale(1.03);
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie {
+    background: #ffe2ee;
+    color: #94677c;
+    padding: 25px 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/* =====================================
+   VISTA PRELIMINAR DEL PEDIDO
+===================================== */
+
+.ticket {
+    background: white;
+    border: 2px solid #efb6ce;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 650px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(190, 100, 140, 0.12);
+}
+
+.ticket h2 {
+    color: #c65387;
+}
+
+.ticket h3 {
+    color: #a83f70;
+}
+
+/* Mensaje de WhatsApp */
+
+#mensaje-whatsapp {
+    display: block;
+    width: 100%;
+    min-height: 300px;
+    padding: 15px;
+    margin: 20px auto;
+    border: 1px solid #efb6ce;
+    border-radius: 12px;
+    background: #fff7fa;
+    color: #70465a;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+/* Ocultar el mensaje de WhatsApp en la página */
+
+#mensaje-whatsapp[hidden] {
+    display: none !important;
+}
+
+/* Botón WhatsApp */
+
+.boton-enviar {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 20px auto 5px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: #25D366;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.boton-enviar:hover {
+    background: #128C4A;
+    transform: scale(1.03);
+}
+
+/* =====================================
+   NOTA DE VENTA
+===================================== */
+
+.factura {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Datos del pedido */
+
+.factura-datos {
+    text-align: center;
+}
+
+/* Título del detalle */
+
+.factura h4 {
+    text-align: center;
+}
+
+/* Tabla de productos */
+
+.tabla-factura {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 15px auto;
+}
+
+/* Espaciado de celdas */
+
+.tabla-factura th,
+.tabla-factura td {
+    padding: 6px 5px;
+    vertical-align: middle;
+    overflow-wrap: break-word;
+}
+
+/* Columna descripción */
+
+.tabla-factura th:nth-child(1),
+.tabla-factura td:nth-child(1) {
+    width: 40%;
+    text-align: left;
+}
+
+/* Columna cantidad */
+
+.tabla-factura th:nth-child(2),
+.tabla-factura td:nth-child(2) {
+    width: 12%;
+    text-align: center;
+}
+
+/* Columna precio unitario */
+
+.tabla-factura th:nth-child(3),
+.tabla-factura td:nth-child(3) {
+    width: 24%;
+    text-align: right;
+}
+
+/* Columna subtotal */
+
+.tabla-factura th:nth-child(4),
+.tabla-factura td:nth-child(4) {
+    width: 24%;
+    text-align: right;
+}
+
+/* Total alineado con la columna subtotal */
+
+.factura-total {
+    display: grid;
+    grid-template-columns: 40% 12% 24% 24%;
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 18px;
+    text-align: right;
+}
+
+.factura-total span {
+    grid-column: 1 / 4;
+    text-align: right;
+    padding-right: 5px;
+}
+
+.factura-total strong {
+    grid-column: 4;
+    text-align: right;
+    padding-right: 5px;
+}
+
+/* Mensaje final */
+
+.factura-pie {
+    text-align: center;
+}
+
+/* Botón WhatsApp */
+
+#btn-enviar-whatsapp {
+    display: block;
+    margin: 20px auto 0;
+}
+
+/* =====================================
+   ADAPTACIÓN PARA TABLET
+===================================== */
+
+@media (max-width: 850px) {
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+/* =====================================
+   ADAPTACIÓN PARA CELULARES
+===================================== */
+
+@media (max-width: 560px) {
+
+    .contenedor {
+        width: calc(100% - 24px);
+    }
+
+    .productos {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .producto {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+
+    .navegacion {
+        gap: 7px;
+    }
+
+    .navegacion a {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .categoria h2 {
+        font-size: 23px;
+    }
+
+    .ticket {
+        padding: 18px 12px;
+    }
+
+    #mensaje-whatsapp {
+        font-size: 13px;
+    }
+}
+
+/* =====================================
+   AJUSTES DE TABLA EN CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .tabla-factura th,
+    .tabla-factura td {
+        font-size: 12px;
+        padding: 6px 3px;
+    }
+
+}
+
