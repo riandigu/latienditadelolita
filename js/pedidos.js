@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // CONFIGURACIÓN DE WHATSAPP
     // =====================================
 
-    const numeroWhatsApp = "56994124894";
+    const numeroWhatsApp = "56944475425";
 
     // =====================================
     // FORMATO DE MONEDA
